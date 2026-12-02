@@ -5,8 +5,16 @@ Clonamos un repositorio desde un terminal a otro por comandos
 
 Aquí utilizamos los codigos desde el el terminal principal.
 
+git add. : Prepara los archivos modificados y nuevos de la carpeta actual
+
+git commid -m : Explicamos que añadimos los archivos
+
+git push: Lo enviamos
+
 <img width="956" height="566" alt="Git hub tarea clon" src="https://github.com/user-attachments/assets/11bf7f52-8a34-417c-b267-d81f20837ef1" />
 
 Y en esta imagen utilizamos el comando de clonar desde el terminal secundario. 
+
+git clone: Clonamos el repositorio
 
 Así podríamos realizar la clonación de un repositorio, desde un terminal a otro, con la utilización de la consola y sus respectivos comandos.
